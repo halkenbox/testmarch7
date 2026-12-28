@@ -10,6 +10,7 @@ function MyApp({ Component, pageProps }: AppProps) {
   return (
     <ThirdwebProvider desiredChainId={activeChainId}>
       <Head>
+        <meta name="robots" content="noindex, nofollow" />
         <title>Boys Adventure</title>
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <meta
